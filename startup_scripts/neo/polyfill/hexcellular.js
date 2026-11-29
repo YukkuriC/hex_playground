@@ -1,9 +1,6 @@
 // port of Hexcellular 1.20.1 (https://github.com/miyucomics/hexcellular)
 // original repo under MIT license
 
-// tests left:
-// TreeList related stuff: FrameEvaluate
-
 ;(() => {
     if (Platform.isLoaded('hexcellular')) return
     let { IotaJS, ActionRegistryJS } = HexJS
@@ -29,6 +26,7 @@
     // config
     let STORAGE_KEY = 'yc:property_storage'
     let PROP_TYPE = 'hexcellular:property'
+    let HAS_HEXOP = Platform.isLoaded('hexoverpowered')
 
     // helpers
     /**
@@ -136,7 +134,8 @@
 
     // iotajs eq
     let PropIotaType = IotaJS.type(PROP_TYPE)
-        .setOperate(true, false, action => {
+        .setOperate(HAS_HEXOP, false, action => {
+            if (!HAS_HEXOP) return
             action.setOperate((env, image, cont) => {
                 // pick iota
                 let name = action.data.getString('name')
