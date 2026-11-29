@@ -1,0 +1,42 @@
+{
+	"hexcasting.iota.hexal:gate": "Gate",
+	"hexcasting.iota.hexal:gate.desc": "a gate",
+	"hexcasting.iota.hexcellular:property": "Property",
+	"hexcasting.iota.hexcellular:property.desc": "a property iota",
+	"hexcasting.iota.moreiotas:entity_type": "Entity Type",
+	"hexcasting.iota.moreiotas:entity_type.desc": "an entity type",
+	"hexcasting.iota.moreiotas:item_type": "Item Type",
+	"hexcasting.iota.moreiotas:item_type.desc": "an item type",
+	"hexcasting.iota.moreiotas:iota_type": "Iota Type",
+	"hexcasting.iota.moreiotas:iota_type.desc": "an iota type",
+
+	"hexal.spelldata.gate": "Gate %d",
+	"moreiotas.spelldata.entity_type": "Type",
+
+	"hexcasting.mishap.invalid_value.class.gate": "a gate",
+	"hexcasting.mishap.invalid_value.gate.offset": "an offset of at most %f blocks",
+	"hexcasting.mishap.invalid_value.class.property": "a property iota",
+	"hexcasting.mishap.invalid_value.writeable_prop": "a writeable property iota",
+	"hexcasting.mishap.invalid_value.class.type.entity": "an entity or entity type",
+	"hexcasting.mishap.invalid_value.blockitementityitemframeitem": "a block, item entity, item frame, or mote",
+
+	"hexcasting.action.hexal:gate/make": "Gate's Reflection",
+	"hexcasting.action.hexal:gate/mark": "Gate's Opening",
+	"hexcasting.action.hexal:gate/unmark": "Gate's Dismissal",
+	"hexcasting.action.hexal:gate/mark/get": "Marked Distillation",
+	"hexcasting.action.hexal:gate/closeable": "Gatekeeper's Purification",
+	"hexcasting.action.hexal:gate/close": "Gate's Closing",
+
+	"hexcasting.action.hexcellular:create_property": "Schrödinger's Reflection",
+	"hexcasting.action.hexcellular:observe_property": "Observation Purification",
+	"hexcasting.action.hexcellular:set_property": "Schrödinger's Gambit",
+	"hexcasting.action.hexcellular:readonly_property": "Schrödinger's Purification",
+
+	"hexcasting.action.moreiotas:type/to_item": "Sorter's Purification",
+	"hexcasting.action.moreiotas:type/entity": "Physician's Purification",
+	"hexcasting.action.moreiotas:type/iota": "Classifier's Purification",
+	"hexcasting.action.moreiotas:type/item_held": "Sorter's Reflection",
+	"hexcasting.action.moreiotas:get_entity/type": "Entity Distillation: Type",
+	"hexcasting.action.moreiotas:zone_entity/type": "Zone Exaltation: Type",
+	"hexcasting.action.moreiotas:zone_entity/not_type": "Zone Exaltation: Not-Type"
+}

@@ -1,0 +1,42 @@
+{
+	"hexcasting.iota.hexal:gate": "门径",
+	"hexcasting.iota.hexal:gate.desc": "一个门径",
+	"hexcasting.iota.hexcellular:property": "质性",
+	"hexcasting.iota.hexcellular:property.desc": "一个质性iota",
+	"hexcasting.iota.moreiotas:entity_type": "实体类型",
+	"hexcasting.iota.moreiotas:entity_type.desc": "一个实体类型",
+	"hexcasting.iota.moreiotas:item_type": "物品类型",
+	"hexcasting.iota.moreiotas:item_type.desc": "一个物品类型",
+	"hexcasting.iota.moreiotas:iota_type": "Iota类型",
+	"hexcasting.iota.moreiotas:iota_type.desc": "一个iota类型",
+
+	"hexal.spelldata.gate": "门径 %d",
+	"moreiotas.spelldata.entity_type": "类型",
+
+	"hexcasting.mishap.invalid_value.class.gate": "一个门径",
+	"hexcasting.mishap.invalid_value.gate.offset": "不超过%f格的偏移量",
+	"hexcasting.mishap.invalid_value.class.property": "一个质性iota",
+	"hexcasting.mishap.invalid_value.writeable_prop": "一个可写的质性iota",
+	"hexcasting.mishap.invalid_value.class.type.entity": "一个实体或实体类型",
+	"hexcasting.mishap.invalid_value.blockitementityitemframeitem": "一个位置向量、物品实体、物品展示框或物品",
+
+	"hexcasting.action.hexal:gate/make": "门径之精思",
+	"hexcasting.action.hexal:gate/mark": "开启门径",
+	"hexcasting.action.hexal:gate/unmark": "解除门径",
+	"hexcasting.action.hexal:gate/mark/get": "标径之馏化",
+	"hexcasting.action.hexal:gate/closeable": "守门人之纯化",
+	"hexcasting.action.hexal:gate/close": "关闭门径",
+
+	"hexcasting.action.hexcellular:create_property": "薛定谔之精思",
+	"hexcasting.action.hexcellular:observe_property": "观测之纯化",
+	"hexcasting.action.hexcellular:set_property": "薛定谔之策略",
+	"hexcasting.action.hexcellular:readonly_property": "薛定谔之纯化",
+
+	"hexcasting.action.moreiotas:type/to_item": "分拣员之纯化",
+	"hexcasting.action.moreiotas:type/entity": "内科医师之纯化",
+	"hexcasting.action.moreiotas:type/iota": "分类学家之纯化",
+	"hexcasting.action.moreiotas:type/item_held": "分拣员之精思",
+	"hexcasting.action.moreiotas:get_entity/type": "实体之馏化：类型",
+	"hexcasting.action.moreiotas:zone_entity/type": "区域之提整：类型",
+	"hexcasting.action.moreiotas:zone_entity/not_type": "区域之提整：非类型"
+}
