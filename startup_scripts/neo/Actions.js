@@ -51,7 +51,7 @@
     })
 
     // using custom iota types
-    let potionIotaCreater = ActionRegistryJS.of('yc:give_me_potion', HexPattern.fromAngleString('deesaaqws', 'EAST', false)).setOperate(
+    let potionIotaCreater = ActionRegistryJS.of('yc:give_me_potion', 'EAST,deesaaqws').setOperate(
         env => {
             let { PotionIota } = this
             return [
